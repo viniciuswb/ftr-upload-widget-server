@@ -242,10 +242,6 @@ ISC
 
 TechDev360
 
-## 🐛 Known Issues
-
-- None currently
-
 ## 📚 Additional Resources
 
 - [Cloudflare R2 Documentation](https://developers.cloudflare.com/r2/)
